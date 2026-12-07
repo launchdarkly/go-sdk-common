@@ -17,7 +17,7 @@ workflows:
     '.github/workflows/gosec.yml':
         - 'actions/checkout@v7.0.1'
         - 'aws-actions/configure-aws-credentials@v6.3.0'
-        - 'securego/gosec@v2.25.0'
+        - 'securego/gosec@v2.30.0'
     '.github/workflows/lint-pr-title.yml': []
     '.github/workflows/release-please.yml':
         - 'googleapis/release-please-action@v5.0.0'
@@ -53,8 +53,8 @@ dependencies:
         commit: 'sha1-85d687fe3b05b4e8281c0be3938e5dd1dad50f18'
         owner_id: 8039656
         repo_id: 622026187
-    'securego/gosec@v2.25.0':
-        ref: 'v2.25.0'
-        commit: 'sha1-223e19b8856e00f02cc67804499a83f77e208f3c'
+    'securego/gosec@v2.30.0':
+        ref: 'v2.30.0'
+        commit: 'sha1-5eb1d104ef85ff2c905c877eb600e8c1dee33a22'
         owner_id: 23195997
         repo_id: 63625434
