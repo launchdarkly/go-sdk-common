@@ -32,7 +32,7 @@ jobs:
           args: --exclude-generated=true --severity=medium --concurrency=1 --fmt json --out=gosec-results.json --stdout --verbose=text --no-fail ./...
       - name: Configure AWS Credentials
         if: github.event_name != 'pull_request'
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.3
         with:
           audience: https://github.com/launchdarkly
           role-to-assume: ${{ secrets.ORG_SECURITY_GHA_ROLE_ARN }}
